@@ -1,7 +1,7 @@
 {
   "shop_name": "Ly Tập Tô",
   "tagline": "Tiệm Sách Tô Màu Chữa Lành · Giấy 180gsm · Gáy Lò Xo Kẽm",
-  "updated_at": "15/12/2026 01:32",
+  "updated_at": "15/12/2026 01:35",
   "categories": [
     "Sách Tô Màu",
     "Bản Limited",
@@ -23,15 +23,15 @@
       "sizes": [
         {
           "size": "A4",
-          "price": 79000
+          "price": 70000
         },
         {
           "size": "A5",
-          "price": 55000
+          "price": 50000
         }
       ],
-      "min_price": 55000,
-      "max_price": 79000,
+      "min_price": 50000,
+      "max_price": 70000,
       "bw_pages": 46,
       "color_pages": 0,
       "total_pages": 46,
