@@ -1,7 +1,7 @@
 {
   "shop_name": "Ly Tập Tô",
   "tagline": "Tiệm Sách Tô Màu Chữa Lành · Giấy 180gsm · Gáy Lò Xo Kẽm",
-  "updated_at": "16/12/2026 10:00",
+  "updated_at": "16/12/2026 10:02",
   "categories": [
     "Sách Tô Màu",
     "Bản Limited",
@@ -19,7 +19,7 @@
       "id": 40,
       "sku": "LPST",
       "name": "Love Potion - sách tranh couple",
-      "category": "Sách Tô Màu",
+      "category": "Bản Limited",
       "sizes": [
         {
           "size": "A4",
