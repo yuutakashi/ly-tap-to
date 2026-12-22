@@ -1,7 +1,7 @@
 {
   "shop_name": "Ly Tập Tô",
   "tagline": "Tiệm Sách Tô Màu Chữa Lành · Giấy 180gsm · Gáy Lò Xo Kẽm",
-  "updated_at": "22/12/2026 13:13",
+  "updated_at": "22/12/2026 13:15",
   "categories": [
     "Sách Tô Màu",
     "Bản Limited",
@@ -15,40 +15,6 @@
     }
   ],
   "products": [
-    {
-      "id": 51,
-      "sku": "VGTD",
-      "name": "valetine ghép trắng đen a5 chỉnh final",
-      "category": "Sách Tô Màu",
-      "sizes": [
-        {
-          "size": "A4",
-          "price": 60000
-        },
-        {
-          "size": "A5",
-          "price": 40000
-        }
-      ],
-      "min_price": 40000,
-      "max_price": 60000,
-      "bw_pages": 30,
-      "color_pages": 0,
-      "total_pages": 30,
-      "is_limited": false,
-      "is_swatch_or_set": false,
-      "gallery": [
-        "assets/p51-valetine-ghep-trang-den-a5-c-01.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-02.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-03.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-04.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-05.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-06.jpg",
-        "assets/p51-valetine-ghep-trang-den-a5-c-07.jpg"
-      ],
-      "video": "",
-      "description": "Chào mừng bạn đã ghé thăm góc nhỏ của Ly Tập Tô ♥\nChúc bạn có những giờ phút tô màu thật thư giãn và chữa lành nhé!\n\nNếu bạn cần tư vấn chọn khổ A4/A5 hoặc có thắc mắc về đơn hàng, đừng ngại nhắn tin cho Ly Tập Tô để được hỗ trợ nhanh nhất nha.\n\n🎨 THÔNG TIN CHI TIẾT SẢN PHẨM:\n- Tên bộ tranh: Sách Tô Màu valetine ghép trắng đen a5 chỉnh final (phong cách dễ thương, chữa lành)\n- Số lượng: Quyển 30 trang in 1 mặt sắc nét, không trùng lặp\n- Định lượng giấy: Giấy ruột dày 180gsm bề mặt mịn đẹp, dễ lên màu\n- Chất liệu bìa: Bìa cứng 300gsm in màu sắc nét kết hợp bìa kính dày dặn bảo vệ quyển tranh luôn mới, không cong góc\n- Kích thước: Đủ 2 size tiện lợi\n  + Khổ A4: Khung tranh rộng rãi, thoải mái phối màu chi tiết\n  + Khổ A5: Nhỏ gọn xinh xắn, dễ dàng mang theo đi học, đi làm hay ra quán cafe\n- Quy cách đóng cuốn: Đóng gáy lò xo kẽm sang xịn (lật phẳng 360° cực dễ tô, chắc chắn, không bung gáy).\n\n🖍️ TƯƠNG THÍCH MÀU & LƯU Ý NHỎ:\n- Phù hợp tô màu chì, màu sáp, bút lông màu và Marker.\n- Lưu ý: Với dòng bút Marker gốc cồn có độ thấm cao, bạn nên lót thêm 1 tờ giấy trắng hoặc tấm lót ở mặt sau tranh khi tô để không bị lem sang trang kế tiếp nhé.\n\n💝 PHÙ HỢP CHO:\n- Người lớn, học sinh, sinh viên muốn thư giãn, giảm căng thẳng sau giờ học/làm việc\n- Các bé luyện khả năng sáng tạo, phối màu và giảm thời gian xem điện thoại\n- Làm quà tặng sinh nhật, quà tặng bạn bè cực kỳ tinh tế và ý nghĩa\n\n✅ CAM KẾT TỪ LY TẬP TÔ:\n- Hình ảnh tranh thật, đúng mẫu, nét in rõ ràng sắc nét\n- Đóng gói chống sốc cẩn thận, hạn chế gãy góc khi vận chuyển\n- Hỗ trợ đổi trả nhanh chóng nếu sản phẩm có lỗi in ấn hoặc hư hại do vận chuyển\n\n#lytapto #sachtomau #botranhtomau #tranhtomauvaletineghéptrắngđena5chỉnhfinal #tranhtomau180gsm #tranhtomaua4 #tranhtomaua5 #tranhtomauchonguoilon #tranhtomauchobe #sachtomauloxo #tranhtomaudethuong #xastress #dễthương #chữalành"
-    },
     {
       "id": 49,
       "sku": "LF",
