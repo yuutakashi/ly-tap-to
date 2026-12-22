@@ -1,7 +1,7 @@
 {
   "shop_name": "Ly Tập Tô",
   "tagline": "Tiệm Sách Tô Màu Chữa Lành · Giấy 180gsm · Gáy Lò Xo Kẽm",
-  "updated_at": "22/12/2026 12:42",
+  "updated_at": "22/12/2026 13:11",
   "categories": [
     "Sách Tô Màu",
     "Bản Limited",
@@ -15,6 +15,36 @@
     }
   ],
   "products": [
+    {
+      "id": 51,
+      "sku": "VGTD",
+      "name": "valetine ghép trắng đen a5 chỉnh final",
+      "category": "Sách Tô Màu",
+      "sizes": [
+        {
+          "size": "A4",
+          "price": 79000
+        },
+        {
+          "size": "A5",
+          "price": 55000
+        }
+      ],
+      "min_price": 55000,
+      "max_price": 79000,
+      "bw_pages": 46,
+      "color_pages": 0,
+      "total_pages": 46,
+      "is_limited": false,
+      "is_swatch_or_set": false,
+      "gallery": [
+        "assets/p51-valetine-ghep-trang-den-a5-c-01.jpg",
+        "assets/p51-valetine-ghep-trang-den-a5-c-02.jpg",
+        "assets/p51-valetine-ghep-trang-den-a5-c-03.jpg"
+      ],
+      "video": "",
+      "description": "Chào mừng bạn đến với tiệm sách tô màu Ly Tập Tô ♥\n\n🎨 THÔNG TIN CHI TIẾT SẢN PHẨM:\n- Tên sản phẩm: valetine ghép trắng đen a5 chỉnh final\n- Số lượng: Quyển 46 trang in 1 mặt sắc nét, không trùng lặp.\n- Định lượng giấy: Giấy dày 180gsm bề mặt mịn, dễ lên màu chì, sáp, marker.\n- Chất liệu bìa: Bìa cứng 300gsm in màu sắc nét kết hợp bìa kính bảo vệ.\n- Kích thước: Khổ A4 rộng rãi, Khổ A5 nhỏ gọn tiện lợi.\n- Đóng cuốn: Gáy lò xo kẽm chắc chắn, mở phẳng 360° cực dễ tô.\n"
+    },
     {
       "id": 49,
       "sku": "LF",
